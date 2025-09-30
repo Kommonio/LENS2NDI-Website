@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lens2NDI - AR Mirror Technology by Kommon.io</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            font-weight: 300;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #fffc00, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .content {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #4a5568;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            color: #718096;
+            font-size: 1.1rem;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .feature {
+            background: #f7fafc;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .feature h3 {
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .feature p {
+            color: #4a5568;
+            margin: 0;
+        }
+        
+        .cta-section {
+            text-align: center;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .cta-section h2 {
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        .legal-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .legal-link {
+            background: white;
+            color: #667eea;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .legal-link:hover {
+            background: #f1f5f9;
+            transform: translateY(-2px);
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 40px 0;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            .legal-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">Lens2NDI</h1>
+            <p class="tagline">Next-Generation AR Mirror Technology</p>
+        </header>
+        
+        <main class="content">
+            <section class="section">
+                <h2>About Lens2NDI</h2>
+                <p>Lens2NDI is an innovative augmented reality mirror system developed by <strong>Kommon.io Inc.</strong> that creates immersive, interactive experiences for physical installations such as retail stores, museums, events, and public spaces.</p>
+                
+                <p>Our technology combines real-time video processing with Snapchat's Camera Kit to deliver professional-grade AR effects that respond instantly to user movements and gestures.</p>
+            </section>
+            
+            <section class="section">
+                <h2>Key Features</h2>
+                <div class="features">
+                    <div class="feature">
+                        <h3>🔄 Real-Time Processing</h3>
+                        <p>Ultra-low latency AR effects that respond immediately to user movements, creating natural and engaging interactions.</p>
+                    </div>
+                    
+                    <div class="feature">
+                        <h3>🔒 Privacy First</h3>
+                        <p>Zero data storage. All video processing happens locally in real-time with no recording, saving, or transmission of user images.</p>
+                    </div>
+                    
+                    <div class="feature">
+                        <h3>📱 Professional Effects</h3>
+                        <p>Powered by Snapchat's Camera Kit, offering high-quality filters and AR experiences trusted by millions of users.</p>
+                    </div>
+                    
+                    <div class="feature">
+                        <h3>🎯 Installation Ready</h3>
+                        <p>Designed for commercial deployments with robust hardware support and easy configuration for various mirror setups.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2>How It Works</h2>
+                <p>Lens2NDI captures video input through NDI (Network Device Interface) technology, processes it through Snapchat's Camera Kit for AR effects, and displays the result on interactive mirror displays. Users see themselves with real-time AR effects and can take photos of their experience.</p>
+                
+                <p>The system is designed for:</p>
+                <ul style="margin: 15px 0; padding-left: 30px; color: #718096;">
+                    <li>Retail fitting rooms and beauty counters</li>
+                    <li>Museum and exhibition interactive displays</li>
+                    <li>Event activations and photo booths</li>
+                    <li>Entertainment venues and gaming centers</li>
+                    <li>Educational institutions and research facilities</li>
+                </ul>
+            </section>
+            
+            <div class="cta-section">
+                <h2>Privacy & Legal Information</h2>
+                <p>We are committed to user privacy and transparent practices. Review our policies to understand how Lens2NDI protects your privacy while delivering exceptional AR experiences.</p>
+                
+                <div class="legal-links">
+                    <a href="privacy-policy.html" class="legal-link">Privacy Policy</a>
+                    <a href="terms-of-service.html" class="legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>&copy; 2024 Kommon.io Inc. All rights reserved.</p>
+            <p>Lens2NDI is a registered trademark of Kommon.io Inc.</p>
+        </footer>
+    </div>
+</body>
+</html>
